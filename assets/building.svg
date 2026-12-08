@@ -107,7 +107,7 @@
 
   <line x1="22" y1="88" x2="738" y2="88" stroke="#30363d" stroke-width="1"/>
   <rect x="22" y="98" width="3" height="26" rx="1.5" fill="#e3b341" opacity="0.85"/>
-  <text x="34" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="url(#amberInk)">CentreMass - decommissioned the parts for hackathon</text>
+  <text x="34" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="url(#amberInk)">CentreMass - getting built right now</text>
 
   <!-- CentreMass: two-wheel stack, acrylic decks, batteries, top mass -->
   <g transform="translate(678,88) scale(0.92)">
